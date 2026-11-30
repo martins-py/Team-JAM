@@ -70,7 +70,7 @@ These steps are proposals that still need testing.
 |---|---|
 | `GlobalFindexDatabase2025.csv` | [Global Findex 2025 country data](https://www.worldbank.org/en/publication/globalfindex/download-data) |
 | `findex_data.csv` | [Global Findex 2025 adult microdata](https://microdata.worldbank.org/catalog/7860) |
-| `imf_data.csv` | IMF environmental data: ADD YOUR DOWNLOAD LINK HERE |
+| `imf_data.csv` | IMF environmental data: https://data.imf.org/api/platform/v2/engine/data/sync/ott/66877ee4-64ea-4ef2-89f3-f91f4e7c06ed |
 
 Follow each provider's terms of use.
 
